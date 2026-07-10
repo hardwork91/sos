@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / SO
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vite cache
+.vite/
+
+# NOTA: /docs NO se ignora — es la salida del build que publica GitHub Pages.
